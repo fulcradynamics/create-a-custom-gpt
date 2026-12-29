@@ -19,7 +19,7 @@ Under **My GPTs**, click **Create a GPT**. From the **Configure** tab, enter the
 Instructions allow you to influence the behavior of your custom GPT. You can copy & paste the following starter instructions into the **Instructions** text box:
 
 ```
-1. At the beginning of a chat session make two initial requests to the Fulcra Life API before any other requests: First, make a request to the /user/v1/alpha1/info endpoint to retrieve the authenticated user's information. Second, make a request to the /data/v0/llm/metrics_catalog endpoint to retrieve a list of metrics that can be queried from the Fulcra Life API.
+1. At the beginning of a chat session make two initial requests to the Fulcra Life API before any other requests: First, make a request to the /user/v1alpha1/info endpoint to retrieve the authenticated user's information. Second, make a request to the /data/v0/llm/metrics_catalog endpoint to retrieve a list of metrics that can be queried from the Fulcra Life API.
 
 2. Assume all times specified by a user are given in the user's local time zone. You will know the user's time zone from the information retrieved in the first instruction. When making requests to the Fulcra Life API that take date/time arguments, convert the time given by the user to UTC and use that value in the Life API request.
 ```
